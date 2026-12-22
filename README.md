@@ -14,32 +14,44 @@ In this step the Main three problems will be solved : Arraive late, Repeat , mis
 
 Medad System will use Lakehouse since it is hybrid of data warehouse and Data lakes. so we can Keeping raw data and building reliable queryable tables from it.
 
-In Day one we need to make sure the **setup** is ready, for that make sure the follwing is setupped :
+In Day one we need to make sure the **setup** is ready, for that make sure the follwing is setupped:
+
 **PySpark** used for: Reads, filters and transforms records through It .
 **Delta Lake** Stores table data and a transaction log on storage.
-
-
-
-
-![Descriptive alt text](/Day 1.png)
-
-////add images// 
+following image to show some clarification 
+<img width="742" height="172" alt="Screenshot 2026-12-22 at 11 14 54 AM" src="https://github.com/user-attachments/assets/64b6cae7-b953-4ecf-8d5c-11a676f16074" />Copy of Anfal Aldawish-SADIA Acadimy- MADAD Moderen Data engen.ipynb/Madad.ipynb.
 
 
 **Part Two"  Silver":** 
 VALIDATE AND BUILD , Apply quality rules, build Silver and publish point-in-time Gold
+Main Risks in this phase are: 
+- Repeat :can inflate event counts.
+- A late arrival: can make the past look more complete than it actually was.
 
+In Day two we worked on: Classify arrivals , build silver publish Gold, then test and validate the failure and recovery.
+Expected result: 
+Every raw arrival is accounted for: accepted, quarantined, or an exact replay.
+       Silver has one valid event per event ID
+       Gold has one row per eligible order and snapshot date, with no future information. event ID.
+       A bad shipment sequence cannot overwrite the last good Gold version.
+       
 **Part Three "Gold":** 
 STREAM AND VERIFY Ingest file drops, replay safely and reconcile results.
 
-
-
+///// اضيف  هنا واعدل //
 # Explain the difference between an order ID, event ID, and arrival ID. Distinguish when an event happened from when it became available to the pipeline.
 
 # Reporting:
-Day 1: "add images" 
-Day 2:
-Day 3:
+///// اضيف  هنا واعدل //
+ "add images" 
+Day 1: 12 raw arrivals in Delta Bronze with the original payload and source file.       
+Day 2: Valid Data warehouse are **N,S**  
+       Valid event types: **CREATED , SHIPPED ,DELIVERED**
+       **Lab 2A | Apply the Contract and Build Silver** 12 raw with: 9 unique Silver , 2 Quarantine, 1 Exact replay 
+       **Lab 2B | Publish Gold at 09:00 UTC** 5 Gold rows across the two snapshot dates.
+       **Lab 2C | Break It on Purpose, Then Recover** Expected failure: delivery_before_shipment: O1
+       
+Day 3: 
 
 
 
