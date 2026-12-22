@@ -13,10 +13,35 @@
 
 Notice: PySpark used for: Reads, filters and transforms records through It . Delta Lake Stores table data and a transaction log on storage. following image to show some clarifications.
 
+# project Repository:
+-
 
 # Project Overview:
-Medad "order system" is a small Mini-Lakehouse that receives order records from their original files, stores them in a way that keeps them traceable, separates valid events from faulty and duplicate records, and then produces a reliable snapshot of each order’s status at a specific time.
+Medad’s **order system** is a small mini-lakehouse that ingests order records from their source files, preserves their traceability, identifies valid events while filtering out faulty and duplicate records, and generates a reliable snapshot of each order’s status at a given point in time.
 
+**Problem the project implmented to fix :**
+The Organization team need to track orders from many Warehouse. So, the team need to make sure the tracking is accurate and showing event recored. The system will sends records such as: the order was created (CREATED), shipped (SHIPPED), delivered (DELIVERED).
+
+Team will face Four Incoming Data Problems so system will fix them: 
+Problem 1 — Duplicate events: The same event is sent twice, inflating activity counts if not deduplicated.
+Problem 2 — Missing or unapproved values: Records lack an event ID or contain unapproved event types or warehouse codes.
+Problem 3 — Late-arriving events: Events occur before 09:00 UTC but arrive after, introducing hindsight bias if included in the snapshot.
+Problem 4 — Impossible meaning: Types look valid, but logic fails (e.g., DELIVERED before SHIPPED), requiring protection of the last known good output.
+
+**How Madad Addresses Them**
+- Preserves every raw arrival for auditability/traceability.
+- Deduplicates into trusted events.
+- Constructs point-in-time (as-of) snapshots using only data known before the decision cutoff.
+- Applies blocking quality gates: if a rule fails, the last good Gold version remains served while only the affected day is rebuilt after correction.
+
+**Benficiary of Medad System**
+1- Order fulfilment team
+2- Data and quality team
+3- Analytics and modelling team
+
+**Notice**
+this project will do not train an AI model, build an interface, or deploy a production system.
+ 
 one order-event Mini-Lakehouse over three days: 
 **raw files → Delta Bronze → Silver → point-in-time Gold**.
 
