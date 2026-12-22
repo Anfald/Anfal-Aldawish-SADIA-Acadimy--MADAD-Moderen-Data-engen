@@ -14,7 +14,16 @@
 Notice: PySpark used for: Reads, filters and transforms records through It . Delta Lake Stores table data and a transaction log on storage. following image to show some clarifications.
 
 # project Repository:
--
+-main
+ |
+  - Image
+    |
+    - Day1.png 
+  - noteboke
+    |
+     - Copy of Anfal Aldawish-SADIA Acadimy- MADAD Moderen Data engieer.ipynb
+  - Readme.md 
+    
 
 # Project Overview:
 Medad’s **order system** is a small mini-lakehouse that ingests order records from their source files, preserves their traceability, identifies valid events while filtering out faulty and duplicate records, and generates a reliable snapshot of each order’s status at a given point in time.
