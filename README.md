@@ -4,7 +4,7 @@
 **How to satrt this lab**  
 ## Setup • Start here each session
 
-1.   Open Madad in Colab:https://colab.research.google.com/github/almiyead-rgb/madad-ae306-data-engineering-labs/blob/main/notebooks/Madad.ipynb#scrollTo=setup. 
+1.   Open Madad in Colab:  [https://colab.research.google.com/github/almiyead-rgb/madad-ae306-data-engineering-labs/blob/main/notebooks/Madad.ipynb#scrollTo=setup ] 
  then select Copy to Drive to make your own working copy. 
   
 2.   Select a CPU runtime. Run the two Setup cells once per session. Wait for Setup OK before starting Day 1. Spark and Delta install from the notebook;
