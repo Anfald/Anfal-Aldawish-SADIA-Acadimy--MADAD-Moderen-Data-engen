@@ -140,7 +140,9 @@ STREAM AND VERIFY Ingest file drops, replay safely and reconcile results.
 
 
 # National references:
-https://github.com/SDAIAAcademy
-[View the Madad Notebook](notebooks/Madad.ipynb)
-https://github.com/almiyead-rgb/madad-ae306-data-engineering-labs
-https://sdaiaacademy.github.io/ae-306/
+[https://github.com/SDAIAAcademy]
+
+[https://github.com/almiyead-rgb/madad-ae306-data-engineering-labs]
+
+
+[https://sdaiaacademy.github.io/ae-306/]
