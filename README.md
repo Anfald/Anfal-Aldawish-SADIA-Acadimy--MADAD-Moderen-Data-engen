@@ -13,7 +13,7 @@
 
 Notice: PySpark used for: Reads, filters and transforms records through It . Delta Lake Stores table data and a transaction log on storage. following image to show some clarifications.
 
-# Repository structure:
+
 ## Repository Structure
 
 ```text
@@ -112,13 +112,13 @@ STREAM AND VERIFY Ingest file drops, replay safely and reconcile results.
 **Day 2:** Valid Data warehouse are **N,S**  
            Valid event types: **CREATED , SHIPPED ,DELIVERED**
 
-       **Lab 2A | Apply the Contract and Build Silver** 12 raw with: 9 unique Silver , 2 Quarantine, 1 Exact replay 
+       Lab 2A | Apply the Contract and Build Silver** 12 raw with: 9 unique Silver , 2 Quarantine, 1 Exact replay 
         <img width="1399" height="657" alt="Day two 1-3 POT " src="https://github.com/user-attachments/assets/1f33a480-88c6-45fe-bd82-182814114abd" />
 
-       **Lab 2B | Publish Gold at 09:00 UTC** 5 Gold rows across the two snapshot dates.
+       Lab 2B | Publish Gold at 09:00 UTC** 5 Gold rows across the two snapshot dates.
         <img width="1399" height="657" alt="Day two 2-3 POT" src="https://github.com/user-attachments/assets/27558358-3186-4915-b7d6-25b3d184ba75" />
 
-       **Lab 2C | Break It on Purpose, Then Recover** Expected failure: delivery_before_shipment: O1
+       Lab 2C | Break It on Purpose, Then Recover** Expected failure: delivery_before_shipment: O1
         <img width="1399" height="657" alt="Day two 3-3 POT" src="https://github.com/user-attachments/assets/783f803c-2a69-457b-b5cb-94d7005b1afa" />
 
        
