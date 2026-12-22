@@ -84,6 +84,16 @@ Every raw arrival is accounted for: accepted, quarantined, or an exact replay.
 **Part Three "Gold":** 
 STREAM AND VERIFY Ingest file drops, replay safely and reconcile results.
 
+# main identifiers for this project:
+
+order_id  | One order may go through several events.
+event_id  | The same event may be resent under a different arrival ID
+arrival_id | it distinguishes each arrival from the others.
+event_time | When did the event happen The second
+arrival_time | When did it reach the system?
+event_type | The event type could be: (CREATED) Or (SHIPPED) Or (DELIVERED)
+warehouse | warehouse code (N or S) 
+
 ///// اضيف  هنا واعدل //
 # Explain the difference between an order ID, event ID, and arrival ID. Distinguish when an event happened from when it became available to the pipeline.
 
