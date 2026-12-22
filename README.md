@@ -14,12 +14,17 @@
 Notice: PySpark used for: Reads, filters and transforms records through It . Delta Lake Stores table data and a transaction log on storage. following image to show some clarifications.
 
 # Repository structure:
+## Repository Structure
+
+```text
 Copy of Anfal Aldawish-SADIA Acadimy- MADAD Moderen Data engee/
-├── noteboke/
-│   └── Copy of Anfal Aldawish-SADIA Acadimy- MADAD Moderen Data engieer.ipynb
-├── image/
-│   ├── day1.png
-└── submission_manifest.json
+├── notebooks/                                                                         # Jupyter notebooks for exploration and analysis
+│   └── Copy of Anfal Aldawish-SADIA Acadimy- MADAD Moderen Data engieer.ipynb         # Main feature engineering and analysis notebook
+├── image/                   
+│   ├── Day1.png
+├── README.md                                                                           # Project documentation
+
+```
     
 
 # Project Overview:
@@ -111,9 +116,10 @@ STREAM AND VERIFY Ingest file drops, replay safely and reconcile results.
         <img width="1399" height="657" alt="Day two 1-3 POT " src="https://github.com/user-attachments/assets/1f33a480-88c6-45fe-bd82-182814114abd" />
 
        **Lab 2B | Publish Gold at 09:00 UTC** 5 Gold rows across the two snapshot dates.
-        <img width="1399" height="657" alt="Day two 2-3 POT" src="https://github.com/user-attachments/assets/46e70852-6744-485a-b55f-4a888f88663f" />
+        <img width="1399" height="657" alt="Day two 2-3 POT" src="https://github.com/user-attachments/assets/27558358-3186-4915-b7d6-25b3d184ba75" />
+
        **Lab 2C | Break It on Purpose, Then Recover** Expected failure: delivery_before_shipment: O1
-       <img width="1399" height="657" alt="Day two 3-3 POT" src="https://github.com/user-attachments/assets/c1c72965-7500-4ab6-9872-73b6f5809fc2" />
+        <img width="1399" height="657" alt="Day two 3-3 POT" src="https://github.com/user-attachments/assets/783f803c-2a69-457b-b5cb-94d7005b1afa" />
 
        
 **Day 3:**
