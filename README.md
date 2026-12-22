@@ -17,7 +17,7 @@ Medad System will use Lakehouse since it is hybrid of data warehouse and Data la
 In Day one we need to make sure the **setup** is ready, for that make sure the follwing is setupped :
 **PySpark** used for: Reads, filters and transforms records through It .
 **Delta Lake** Stores table data and a transaction log on storage.
-![Compute Does the Work. Storage Keeps the Data. ](Anfal-Aldawish-SADIA-Acadimy--MADAD-Moderen-Data-engen/Day 1.png)
+![Compute Does the Work. Storage Keeps the Data. ](/Day 1.png)
 
 ////add images// 
 
