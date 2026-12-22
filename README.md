@@ -1,6 +1,18 @@
 
 # Anfal-Aldawish-SDAIA-Acadimy--MADAD-Moderen-Data-engineer
-[View the Madad Notebook](notebooks/Madad.ipynb)
+
+**How to satrt this lab**  
+## Setup • Start here each session
+
+1.   Open Madad in Colab:https://colab.research.google.com/github/almiyead-rgb/madad-ae306-data-engineering-labs/blob/main/notebooks/Madad.ipynb#scrollTo=setup. 
+ then select Copy to Drive to make your own working copy. 
+  
+2.   Select a CPU runtime. Run the two Setup cells once per session. Wait for Setup OK before starting Day 1. Spark and Delta install from the notebook;
+3.  Run today's section and its check. Save the same notebook to Drive when prompted.
+
+
+Notice: PySpark used for: Reads, filters and transforms records through It . Delta Lake Stores table data and a transaction log on storage. following image to show some clarifications.
+
 
 # Project Overview:
 Medad "order system" is a small Mini-Lakehouse that receives order records from their original files, stores them in a way that keeps them traceable, separates valid events from faulty and duplicate records, and then produces a reliable snapshot of each order’s status at a specific time.
@@ -58,4 +70,6 @@ Day 3:
 
 # National references:
 https://github.com/SDAIAAcademy
-
+[View the Madad Notebook](notebooks/Madad.ipynb)
+https://github.com/almiyead-rgb/madad-ae306-data-engineering-labs
+https://sdaiaacademy.github.io/ae-306/
