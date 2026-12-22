@@ -1,4 +1,4 @@
-<img width="742" height="172" alt="Screenshot 2026-12-22 at 11 14 54 AM" src="https://github.com/user-attachments/assets/64b6cae7-b953-4ecf-8d5c-11a676f16074" />Copy of Anfal Aldawish-SADIA Acadimy- MADAD Moderen Data engen.ipynb/Madad.ipynb.
+
 # Anfal-Aldawish-SDAIA-Acadimy--MADAD-Moderen-Data-engineer
 [View the Madad Notebook](notebooks/Madad.ipynb)
 
@@ -20,6 +20,8 @@ In Day one we need to make sure the **setup** is ready, for that make sure the f
 
 
 
+
+![Descriptive alt text](/Day 1.png)
 
 ////add images// 
 
