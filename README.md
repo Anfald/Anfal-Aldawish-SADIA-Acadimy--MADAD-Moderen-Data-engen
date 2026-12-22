@@ -67,7 +67,10 @@ In Day one we need to make sure the **setup** is ready, for that make sure the f
 **PySpark** used for: Reads, filters and transforms records through It .
 **Delta Lake** Stores table data and a transaction log on storage.
 following image to show some clarification 
+
+
 <img width="742" height="172" alt="Screenshot 2026-12-22 at 11 14 54 AM" src="https://github.com/user-attachments/assets/64b6cae7-b953-4ecf-8d5c-11a676f16074" />
+
 
 
 **Part Two"  Silver":** 
@@ -87,6 +90,8 @@ Every raw arrival is accounted for: accepted, quarantined, or an exact replay.
 STREAM AND VERIFY Ingest file drops, replay safely and reconcile results.
 
 # main identifiers for this project:
+   Synthetic Data: All input datasets used in this pipeline are synthetic, generated to simulate realistic e-commerce order lifecycles and warehouse scan events.
+
 | identifiers   | meaning                                                        |
 | ------------- | -------------                                                  |
 | order_id      | One order may go through several events.                       |
@@ -99,8 +104,13 @@ STREAM AND VERIFY Ingest file drops, replay safely and reconcile results.
 
 
 
-///// اضيف  هنا واعدل //
-# Explain the difference between an order ID, event ID, and arrival ID. Distinguish when an event happened from when it became available to the pipeline.
+
+
+# Pipeline Architecture & Data Flow
+
+<img width="553" height="535" alt="Screenshot 2026-12-22 at 8 21 14 PM" src="https://github.com/user-attachments/assets/b3316893-f7ca-41c2-b515-961ad0817bd3" />
+
+
 
 # Reporting:
 **Day 1:**  12 raw arrivals in Delta Bronze with the original payload and source file. 
@@ -113,13 +123,13 @@ STREAM AND VERIFY Ingest file drops, replay safely and reconcile results.
            Valid event types: **CREATED , SHIPPED ,DELIVERED**
 
        Lab 2A | Apply the Contract and Build Silver** 12 raw with: 9 unique Silver , 2 Quarantine, 1 Exact replay 
-        <img width="1399" height="657" alt="Day two 1-3 POT " src="https://github.com/user-attachments/assets/1f33a480-88c6-45fe-bd82-182814114abd" />
+   <img width="1399" height="657" alt="Day two 1-3 POT " src="https://github.com/user-attachments/assets/1f33a480-88c6-45fe-bd82-182814114abd" />
 
        Lab 2B | Publish Gold at 09:00 UTC** 5 Gold rows across the two snapshot dates.
-        <img width="1399" height="657" alt="Day two 2-3 POT" src="https://github.com/user-attachments/assets/27558358-3186-4915-b7d6-25b3d184ba75" />
+   <img width="1399" height="657" alt="Day two 2-3 POT" src="https://github.com/user-attachments/assets/27558358-3186-4915-b7d6-25b3d184ba75" />
 
        Lab 2C | Break It on Purpose, Then Recover** Expected failure: delivery_before_shipment: O1
-        <img width="1399" height="657" alt="Day two 3-3 POT" src="https://github.com/user-attachments/assets/783f803c-2a69-457b-b5cb-94d7005b1afa" />
+   <img width="1399" height="657" alt="Day two 3-3 POT" src="https://github.com/user-attachments/assets/783f803c-2a69-457b-b5cb-94d7005b1afa" />
 
        
 **Day 3:**
