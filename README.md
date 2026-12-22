@@ -98,6 +98,10 @@ warehouse | warehouse code (N or S)
 # Explain the difference between an order ID, event ID, and arrival ID. Distinguish when an event happened from when it became available to the pipeline.
 
 # Reporting:
+
+why a replay is not a second event and why E15 is absent from the 09:00 feature row.
+
+
 ///// اضيف  هنا واعدل //
  "add images" 
 Day 1: 12 raw arrivals in Delta Bronze with the original payload and source file.       
