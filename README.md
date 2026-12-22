@@ -19,7 +19,7 @@ In Day one we need to make sure the **setup** is ready, for that make sure the f
 **Delta Lake** Stores table data and a transaction log on storage.
 
 
-![Descriptive alt text](main/Day 1.png)
+
 
 ////add images// 
 
