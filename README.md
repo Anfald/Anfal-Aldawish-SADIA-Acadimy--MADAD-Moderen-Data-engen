@@ -13,16 +13,13 @@
 
 Notice: PySpark used for: Reads, filters and transforms records through It . Delta Lake Stores table data and a transaction log on storage. following image to show some clarifications.
 
-# project Repository:
--main
- |
-  - Image
-    |
-    - Day1.png 
-  - noteboke
-    |
-     - Copy of Anfal Aldawish-SADIA Acadimy- MADAD Moderen Data engieer.ipynb
-  - Readme.md 
+# Repository structure:
+Copy of Anfal Aldawish-SADIA Acadimy- MADAD Moderen Data engee/
+├── noteboke/
+│   └── Copy of Anfal Aldawish-SADIA Acadimy- MADAD Moderen Data engieer.ipynb
+├── image/
+│   ├── day1.png
+└── submission_manifest.json
     
 
 # Project Overview:
@@ -65,7 +62,7 @@ In Day one we need to make sure the **setup** is ready, for that make sure the f
 **PySpark** used for: Reads, filters and transforms records through It .
 **Delta Lake** Stores table data and a transaction log on storage.
 following image to show some clarification 
-<img width="742" height="172" alt="Screenshot 2026-12-22 at 11 14 54 AM" src="https://github.com/user-attachments/assets/64b6cae7-b953-4ecf-8d5c-11a676f16074" />Copy of Anfal Aldawish-SADIA Acadimy- MADAD Moderen Data engen.ipynb/Madad.ipynb.
+<img width="742" height="172" alt="Screenshot 2026-12-22 at 11 14 54 AM" src="https://github.com/user-attachments/assets/64b6cae7-b953-4ecf-8d5c-11a676f16074" />
 
 
 **Part Two"  Silver":** 
@@ -85,33 +82,43 @@ Every raw arrival is accounted for: accepted, quarantined, or an exact replay.
 STREAM AND VERIFY Ingest file drops, replay safely and reconcile results.
 
 # main identifiers for this project:
+| identifiers   | meaning                                                        |
+| ------------- | -------------                                                  |
+| order_id      | One order may go through several events.                       |
+| event_id      | The same event may be resent under a different arrival ID      |
+| arrival_id    | it distinguishes each arrival from the others.                 |
+| event_time    | When did the event happen The second                           |
+| arrival_time  | When did it reach the system?                                  |
+| event_type    | The event type could be: (CREATED) Or (SHIPPED) Or (DELIVERED) |
+| warehouse     | warehouse code (N or S)                                        |
 
-order_id  | One order may go through several events.
-event_id  | The same event may be resent under a different arrival ID
-arrival_id | it distinguishes each arrival from the others.
-event_time | When did the event happen The second
-arrival_time | When did it reach the system?
-event_type | The event type could be: (CREATED) Or (SHIPPED) Or (DELIVERED)
-warehouse | warehouse code (N or S) 
+
 
 ///// اضيف  هنا واعدل //
 # Explain the difference between an order ID, event ID, and arrival ID. Distinguish when an event happened from when it became available to the pipeline.
 
 # Reporting:
+**Day 1:**  12 raw arrivals in Delta Bronze with the original payload and source file. 
+ <img width="742" height="172" alt="Day one 1-2 POT" src="https://github.com/user-attachments/assets/147b3723-ce41-45f7-a666-aaaf33eb4047" />
 
-why a replay is not a second event and why E15 is absent from the 09:00 feature row.
+ <img width="1399" height="657" alt="Day one 2-2 POT" src="https://github.com/user-attachments/assets/c1738add-aba7-43d2-aaae-056a84b9f261" />
 
 
-///// اضيف  هنا واعدل //
- "add images" 
-Day 1: 12 raw arrivals in Delta Bronze with the original payload and source file.       
-Day 2: Valid Data warehouse are **N,S**  
-       Valid event types: **CREATED , SHIPPED ,DELIVERED**
+**Day 2:** Valid Data warehouse are **N,S**  
+           Valid event types: **CREATED , SHIPPED ,DELIVERED**
+
        **Lab 2A | Apply the Contract and Build Silver** 12 raw with: 9 unique Silver , 2 Quarantine, 1 Exact replay 
+        <img width="1399" height="657" alt="Day two 1-3 POT " src="https://github.com/user-attachments/assets/1f33a480-88c6-45fe-bd82-182814114abd" />
+
        **Lab 2B | Publish Gold at 09:00 UTC** 5 Gold rows across the two snapshot dates.
+        <img width="1399" height="657" alt="Day two 2-3 POT" src="https://github.com/user-attachments/assets/46e70852-6744-485a-b55f-4a888f88663f" />
        **Lab 2C | Break It on Purpose, Then Recover** Expected failure: delivery_before_shipment: O1
+       <img width="1399" height="657" alt="Day two 3-3 POT" src="https://github.com/user-attachments/assets/c1c72965-7500-4ab6-9872-73b6f5809fc2" />
+
        
-Day 3: 
+**Day 3:**
+<img width="1377" height="786" alt="Day three 1-3POT" src="https://github.com/user-attachments/assets/154ef8f2-aef6-485b-9aca-25f125f6e245" />
+ <img width="1377" height="753" alt="Day three 2-3POT" src="https://github.com/user-attachments/assets/8d171ba6-e64e-47a4-b9d9-ddbc2b287c25" />
 
 
 
